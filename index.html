@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <section class="hero">
+    <!-- Left side: text -->
+    <div class="intro">
+      <h1><span>Welcome to</span><br>My Portfolio</h1>
+      <p class="job"><span id="typing"></span>|</p>
+      <p class="text">I build websites, apps and smart tools. Write two or three lines about yourself here.</p>
+      <a class="btn orange" href="#about">See my projects →</a>
+      <a class="btn" href="mailto:you@example.com">Contact me →</a>
+    </div>
+
+    <!-- Right side: hanging badge -->
+    <div id="stage">
+      <div id="strap">Your Name</div>
+      <div id="badge" tabindex="0" aria-label="ID badge. Drag it, or press Enter to flip it.">
+        <div id="card">
+          <div class="face front">
+            <h2>DEVELOPER</h2>
+            <!-- Put your picture next to this file and name it photo.jpg -->
+            <div class="photo"><img src="photo.jpg" alt="My photo" onerror="this.remove()"></div>
+            <div class="name">YOUR NAME</div>
+            <strong>PORTFOLIO</strong>
+          </div>
+          <div class="face back">
+            <!-- Replace this box with your QR code image -->
+            <div class="qr">QR CODE</div>
+            <p>Scan to contact me</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hi, I'm <b>Your Name</b>. Talk about your studies, your skills and your projects here.</p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
